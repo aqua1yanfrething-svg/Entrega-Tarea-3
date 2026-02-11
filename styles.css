@@ -1,0 +1,102 @@
+/* Colores basados en el PDF */
+.fondo-navegador {
+    background-color: #f8f9fa;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+.etiqueta-fondo {
+    font-size: 0.8rem;
+    margin-bottom: 2px;
+    color: #555;
+}
+
+.fondo-principal {
+    background-color: #cccccc; /* Gris del fondo principal */
+    border: 1px solid #000;
+    padding: 10px;
+}
+
+/* Header Sections */
+.info-referencial {
+    background-color: #c4dfb4; /* Verde claro */
+    border: 1px solid #333;
+    padding: 40px 10px;
+}
+
+.contenido-relacionado {
+    background-color: #a9d18e; /* Verde medio */
+    border: 1px solid #333;
+    padding: 40px 10px;
+}
+
+/* Navigation */
+.navegacion-principal {
+    background-color: #548235; /* Verde oscuro */
+    color: #e2f0d9;
+    padding: 10px;
+    border: 1px solid #333;
+    font-weight: bold;
+}
+
+/* Aside & Main */
+.aside-section {
+    background-color: #dae3f3; /* Azul muy claro */
+    border: 1px solid #333;
+    padding: 15px;
+}
+
+.contenido-box {
+    background-color: #b4c7e7; /* Azul medio */
+    border: 1px solid #333;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.main-section {
+    background-color: #dae3f3;
+    border: 1px solid #333;
+    padding: 15px;
+}
+
+.article-box {
+    background-color: #8497b0; /* Azul grisáceo */
+    color: white;
+    padding: 10px;
+    border: 1px solid #333;
+}
+
+/* Images Row */
+.img-container {
+    background-color: #dae3f3;
+    border: 1px solid #333;
+    padding: 15px 5px;
+}
+
+.img-box {
+    background-color: #f4b183; /* Naranja/Salmón */
+    border: 1px solid #333;
+    height: 80px;
+    margin: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Footer */
+.footer-section {
+    background-color: #767171; /* Gris oscuro */
+    color: white;
+    padding: 10px 0;
+}
+
+.footer-box {
+    background-color: #444444;
+    border: 1px solid #fff;
+    padding: 5px 20px;
+    margin: 5px;
+    width: 90%;
+    text-align: center;
+}
